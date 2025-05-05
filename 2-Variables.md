@@ -64,9 +64,9 @@ Use of an arithmetic operator represents an expression, meaning it returns a val
 There are 3 boolean operators which describe a comparison between 2 boolean values.
 | Symbol | Function | Example | Notes |
 | :--:   | :--:     | :--:    | :--:  |
-| ```!```  | NOT/Negation | cpp bool x = !true               | "Flips" a bool, x is true. |
-| ```&&``` | AND          | ```cpp bool x = true && false``` | If both values are true, returns true. ```x``` is ```false```. |
-| ```||``` | OR           | ```cpp bool x = true || false``` | If at least one value is true, returns true. ```x``` is ```true```. |
+| ```!```  | NOT/Negation | ```bool x = !true```         | "Flips" a bool, x is true. |
+| ```&&``` | AND          | ```bool x = true && false``` | If both values are true, returns true. ```x``` is ```false```. |
+| ```\|\|``` | OR           | ```bool x = true \|\| false``` | If at least one value is true, returns true. ```x``` is ```true```. |
 
 Same with arithmetic operators, using a logical operator represents an expression that you can assign to a variable. ```true || false``` is the same as ```true```, so ```x = true``` is the same as ```x = true || false```
 
